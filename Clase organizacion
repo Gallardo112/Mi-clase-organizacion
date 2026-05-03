@@ -4,6 +4,9 @@ class clase_organizacion:
         self.__num2 = num2
         self.__num3 = num3
 
+# metodos 
 
+    def sumar(self):
+        return self.__num1 + self.__num2 + self.__num3
 
     
